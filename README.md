@@ -12,7 +12,7 @@
     
 <sub>19 yo   male  this is wip cuz im lazzy
 
-<img width="300" alt="8328" src="https://github.com/user-attachments/assets/9bbd5e86-efbc-4d5b-898e-85988eb8da7e" />
+<img width="200" alt="Untitled6_20261129212646" src="https://github.com/user-attachments/assets/19f89a9d-2653-49af-b588-d60d24ee59e5" />
 
 
  <a href="https://mybrainirotting.atabook.org/"><sub>ata</a>  <a href="https://restlessending.straw.page"><sub>straw wip</a>
