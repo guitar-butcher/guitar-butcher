@@ -12,6 +12,7 @@
     
 <sub>19 yo   male  this is wip cuz im lazzy
 
+<img width="200" alt="8700" src="https://github.com/user-attachments/assets/86c5289a-15e9-45dc-b350-35ce2cd5b7dc" />
 
 
 
