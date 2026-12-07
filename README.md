@@ -13,7 +13,8 @@
     
 <sub>19 yo   male  
 
-<img width="180" alt="8862" src="https://github.com/user-attachments/assets/04378df2-6c63-4257-a0de-c3f535bee414" />
+<img width="100" alt="8993" src="https://github.com/user-attachments/assets/3742f3dd-6548-46dd-9b79-d6d551a5d9b3" />
+
 
 
 
