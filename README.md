@@ -11,9 +11,9 @@
 
 
     
-<sub>19 yo   male 
+<sub>19 yo   male  
 
-<img width="200" alt="8976" src="https://github.com/user-attachments/assets/a45c25e2-7efd-46c0-a2f8-94a4eec99675" />
+<img width="97" height="57" alt="8989" src="https://github.com/user-attachments/assets/c35b2846-3aac-4d0a-ba3e-a781357d65a7" />
 
 
 
