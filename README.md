@@ -30,7 +30,7 @@
 
 
 
-<div id="text" align="center"> ⠀  <a href="https://github.com/coldatIantic"><sub>cutie</a> 
+<div id="text" align="center"> ⠀  <a href="https://github.com/coldatIantic"><sub>snookums</a> 
 
 
  
