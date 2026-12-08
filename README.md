@@ -1,17 +1,5 @@
 <div align="center">
 
-<sub>deco my tree thanku [click here](https://colormytree.me/2026/01M8TEEEP2JRKRC4ZYY1YAT5X6) 
-
--------
-<sub>chill im easy, <a
-                             href="https://github.com/sydsterz">@syd</a>
-
-
-
-
-
-    
-<sub>19 yo   male  heavy tord and vee kin
 
 
 
@@ -22,17 +10,6 @@
 
 
 
- <a href="https://mybrainirotting.atabook.org/"><sub>ata</a>  <a href="https://restlessending.straw.page"><sub>straw wip</a>
-<a href="https://github.com/horroryaoi"><sub>main gh</a>
-
-
-
-
-
-
-
-
-<div id="text" align="center"> ⠀  <a href="https://github.com/coldatIantic"><sub>snookums</a> 
 
 
  
@@ -40,15 +17,9 @@
   <summary><small>ㅤㅤ( ꈍᴗꈍ)
 
 </summary>
-  <p></p>
-         
-<a href="https://github.com/sydsterz"><sub>syd</sub></a> 
-<a href="https://github.com/deepaffection"><sub>niko</sub></a> 
-<a href="https://github.com/rinsagi"><sub>cari</sub></a>      
-<a href="https://github.com/lokeean"><sub>yves</sub></a> 
-<a href="https://github.com/piehiker"><sub>tes</sub></a>ㅤ<a href="https://github.com/infugue"><sub>sil</sub></a>ㅤ<a href="https://github.com/yubelsrevenge"><sub>jaden</sub></a>ㅤ<a href="https://github.com/yaoiliker"><sub>raven</sub></a>ㅤ<a href="https://github.com/yvoisen"><sub>yvo</sub></a>ㅤ<a href="https://github.com/TEARY-EYED"><sub>darcy</sub></a>ㅤ<a href="https://github.com/moonloverr"><sub>nikk</sub></a>ㅤ<a href="https://github.com/scrsonmythighs"><sub>rin (moemaxxer)</sub></a>ㅤ<a href="https://github.com/bIackbirds"><sub>remy</sub></a>ㅤ<a href="https://github.com/KANDYGUTZ"><sub>viv</sub></a>ㅤ<a href="https://github.com/tirgery123"><sub>wumble</sub></a>
-<a href="https://github.com/jokechi"><sub>vee</sub></a>
-
+  <p></p> 
+  <div id="text" align="center"> ⠀  <a href="https://github.com/coldatIantic"><sub>viss</a> 
+<a href="https://github.com/sydsterz"><sub>syd</sub></a> <a href="https://github.com/ravition"><sub>kami</sub></a> <a href="https://github.com/TEARY-EYED"><sub>darcy</sub></a>  <a href="https://github.com/lokeean"><sub>yves</sub></a> <a href="https://github.com/jokechi"><sub>vee</sub></a>  <a href="https://github.com/infugue"><sub>sil</sub></a>  <a href="https://github.com/yubelsrevenge"><sub>jaden</sub></a>  
 ㅤ
 </details>
 ㅤ
