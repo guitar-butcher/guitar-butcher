@@ -7,10 +7,10 @@
 
 <sub>[straw](https://restlessending.straw.page)
 
+<img width="190"  alt="9166" src="https://github.com/user-attachments/assets/e9e69aa5-6c97-4338-a67c-dcc179e5c0e0" />
 
 
-
-
+<sub>ac : redblueyaoi on tt
 
 
  
