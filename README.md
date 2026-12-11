@@ -7,6 +7,9 @@
 
 <sub>[straw](https://restlessending.straw.page)
 
+<img width="200"  alt="Screenshot 2026-12-10 11 04 31 PM" src="https://github.com/user-attachments/assets/07a9fc3b-961f-40ca-942c-08c436641f8f" />
+
+<sub>evil trevor mogs [@remy](https://github.com/drippysoup)
 
 
 <sub> pfp ac : redblueyaoi on tt
