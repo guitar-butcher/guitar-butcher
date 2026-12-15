@@ -22,7 +22,7 @@
 </summary>
   <p></p> 
   <div id="text" align="center"> ⠀  <a href="https://github.com/coldatIantic"><sub>viss</a> 
-<a href="https://github.com/sydsterz"><sub>syd</sub></a> <a href="https://github.com/ravition"><sub>kami</sub></a> <a href="https://github.com/TEARY-EYED"><sub>darcy</sub></a>  <a href="https://github.com/lokeean"><sub>yves</sub></a> <a href="https://github.com/jokechi"><sub>vee</sub></a>  <a href="https://github.com/infugue"><sub>sil</sub></a>  <a href="https://github.com/yubelsrevenge"><sub>jaden</sub></a>  
+<a href="https://github.com/sydsterz"><sub>syd</sub></a>  <a href="https://github.com/TEARY-EYED"><sub>darcy</sub></a>  <a href="https://github.com/lokeean"><sub>yves</sub></a> <a href="https://github.com/jokechi"><sub>vee</sub></a>  <a href="https://github.com/infugue"><sub>sil</sub></a>  <a href="https://github.com/yubelsrevenge"><sub>jaden</sub></a>  
 ㅤ
 </details>
 ㅤ
