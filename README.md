@@ -8,6 +8,10 @@
 
 <sub>19 yo male c+h enc i sit w evb
 
+<sub>[small byi](https://rentry.co/myneverendingguilt)
+
+<sub>I haven't finished my straw yet + need to rmk other links so this byi will have to do for now
+
 <sub>and I'm winning [@remy](https://github.com/drippysoup)
 
 
