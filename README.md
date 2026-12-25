@@ -7,7 +7,8 @@
 
 
 <sub>19 yo male c+h enc i sit w evb
-[rentry](https://rentry.co/heartacheshurt)
+
+<sub>[rentry](https://rentry.co/heartacheshurt)
 
 <sub>I haven't finished my straw yet + need to rmk other links so this byi will have to do for now
 
